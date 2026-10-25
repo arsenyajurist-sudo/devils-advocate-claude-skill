@@ -129,7 +129,8 @@ devils-advocate/
 
 Скилл создан как часть проекта **«Цифровой мозг»** — сообщества про ИИ для юристов и предпринимателей.
 
-- 📱 Telegram: [Подписаться на «Цифровой мозг»](https://t.me/podpiska_advokat_bot?start=skill_devil)
+- 📱 Telegram: [Канал «Цифровой мозг» — ИИ для юристов](https://t.me/arsenya_aimozg)
+- 🎓 Бесплатные вебинары и запись: [@arsenya_ai_bot](https://t.me/arsenya_ai_bot)
 - 📸 Instagram: [@arsenya_advokat](https://www.instagram.com/arsenya_advokat/)
 - 🎬 VK: [vk.com/arsenyar](https://vk.com/arsenyar)
 
